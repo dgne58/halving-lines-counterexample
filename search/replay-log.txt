@@ -1,0 +1,4 @@
+seed seed30.txt: 69 halving lines
+elapsed=20s rays=1084468 boundaries=90133292 accepted=977967 accepted-at-69=301184 best=69 found=false
+HIT 70 halving lines at repro-replay\counterexample-worker-7.txt, worker=7 iteration=1753442
+elapsed=33s rays=1753443 boundaries=145042612 accepted=1581226 accepted-at-69=487653 best=70 found=true

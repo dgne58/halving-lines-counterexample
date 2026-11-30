@@ -1,0 +1,33 @@
+info: k30-formalization: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/16] Built CrossingIdentity (2.4s)
+info: CrossingIdentity.lean:555:0: 'CrossingIdentity.crossing_add_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CrossingIdentity.lean:556:0: 'CrossingIdentity.partition_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CrossingIdentity.lean:557:0: 'CrossingIdentity.identity_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/16] Built K30Arithmetic (2.4s)
+info: K30Arithmetic.lean:103:0: 'K30Arithmetic.preliminary' depends on axioms: [propext, Quot.sound]
+info: K30Arithmetic.lean:104:0: 'K30Arithmetic.tight_of_near_minimum' depends on axioms: [propext, Quot.sound]
+info: K30Arithmetic.lean:105:0: 'K30Arithmetic.exact_lower_bound' depends on axioms: [propext, Quot.sound]
+ℹ [6/16] Built MiddleGate (2.4s)
+info: MiddleGate.lean:50:0: 'MiddleGate.cyclic_bound' depends on axioms: [propext, Quot.sound]
+info: MiddleGate.lean:51:0: 'MiddleGate.inequality_from_blocks' depends on axioms: [propext, Quot.sound]
+ℹ [8/16] Built MonochromaticDegrees (2.4s)
+info: MonochromaticDegrees.lean:126:0: 'MonochromaticDegrees.bound20' depends on axioms: [propext, Quot.sound]
+info: MonochromaticDegrees.lean:127:0: 'MonochromaticDegrees.bound33' depends on axioms: [propext, Quot.sound]
+info: MonochromaticDegrees.lean:128:0: 'MonochromaticDegrees.largest_four_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/16] Built BichromaticGates (2.4s)
+info: BichromaticGates.lean:85:0: 'BichromaticGates.gateConservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BichromaticGates.lean:86:0: 'BichromaticGates.bichromatic15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BichromaticGates.lean:87:0: 'BichromaticGates.total_atMost69' depends on axioms: [propext, Quot.sound]
+ℹ [12/16] Built HalvingLines (42s)
+info: HalvingLines.lean:95:0: 'HalvingLines.published_admissible' does not depend on any axioms
+info: HalvingLines.lean:96:0: 'HalvingLines.new_admissible' does not depend on any axioms
+info: HalvingLines.lean:97:0: 'HalvingLines.published_halving' does not depend on any axioms
+info: HalvingLines.lean:98:0: 'HalvingLines.new_halving' does not depend on any axioms
+info: HalvingLines.lean:99:0: 'HalvingLines.published_crossings' does not depend on any axioms
+info: HalvingLines.lean:100:0: 'HalvingLines.new_crossings' does not depend on any axioms
+info: HalvingLines.lean:101:0: 'HalvingLines.refute' does not depend on any axioms
+ℹ [14/16] Built K30Reduction (622ms)
+info: K30Reduction.lean:31:0: 'K30Reduction.lower_bound_from_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: K30Reduction.lean:32:0: 'K30Reduction.disproof_from_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (16 jobs).

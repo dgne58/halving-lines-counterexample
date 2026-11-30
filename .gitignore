@@ -1,0 +1,7 @@
+.replay/
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.exe
